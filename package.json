@@ -1,0 +1,16 @@
+{
+  "name": "feathered-fugitive-turkey-escape",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Feathered Fugitive: The Great Gobble Getaway - an original turkey escape game for make.fun's turkey-run-game-01 bounty.",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node serve.ts",
+    "build": "node main.ts",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
